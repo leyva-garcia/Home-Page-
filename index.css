@@ -46,12 +46,12 @@ body {
 }
 
 
-#perfil {
+#logo {
     width: 100px;
     margin: 15px;
     border-radius: 8px;
     box-sizing: border-box;
-    border: 3px solid black;
+    height: 120px;
 
 }
 
@@ -67,4 +67,34 @@ body {
     margin: 20px auto 20px auto;
     border-radius: 8px;
     overflow: hidden;
+}
+
+.whatsapp{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  width: 60px;
+  height: 60px;
+
+  background: #25d366;
+  color: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 35px;
+
+  text-decoration: none;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+
+  transition: 0.3s;
+}
+
+.whatsapp:hover{
+  transform: scale(1.1);
 }
